@@ -1,3 +1,3 @@
 * Plotly
 * h2o
-* swirl
+* swirl (learning package )
