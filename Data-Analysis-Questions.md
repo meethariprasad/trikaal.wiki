@@ -1,5 +1,5 @@
-#Data Analysis Questions on column
-#1. What is the data type as per definition?
+#Data Analysis Questions on column  
+#1. What is the data type as per definition?  
 #2. What is Stored Data type?
 #3. Is change of Data Type  is Succesful?
 #4. Are there any NA?
