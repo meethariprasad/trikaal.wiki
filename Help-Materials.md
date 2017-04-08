@@ -14,3 +14,4 @@ Code is being written from scratch in https://github.com/meethariprasad/datascie
 It is important to see how can we scale for larger data sets. Batch Gradient descent is good, but slow in converging for large data sets. We will do something different, we will stochastically perform descent.
 Check this out: https://www.quora.com/Whats-the-difference-between-gradient-descent-and-stochastic-gradient-descent
 Code: https://github.com/meethariprasad/datasciencecoursera/blob/master/Learning/Linear%20Regression.R 
+http://leon.bottou.org/publications/pdf/compstat-2010.pdf
