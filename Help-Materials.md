@@ -1,5 +1,4 @@
-Algorithm 1: Linear Regression  
-
+Algorithm 1: Linear Regression 
 1. Gauss Markov Approach (or Normal Equation Methods) to Solve the Linear Regression.  
   
 Theory: https://en.wikipedia.org/wiki/Gauss%E2%80%93Markov_theorem  
